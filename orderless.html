@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0b1120;
+    padding:50px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+
+.list-box{
+    background:#172033;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(0,255,255,.2);
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.list-box h2{
+    color:#00c6ff;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.list-box ol,
+.list-box ul{
+    color:#fff;
+    padding-left:25px;
+}
+
+.list-box li{
+    background:#1f2937;
+    margin:10px 0;
+    padding:12px 15px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.list-box li:hover{
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    transform:translateX(8px);
+    cursor:pointer;
+}
+</style>
+<body>
+
+<div class="container">
+
+    <div class="list-box">
+        <h2>📋 Ordered List</h2>
+
+        <ol>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>React JS</li>
+            <li>Node JS</li>
+            <li>PHP</li>
+            <li>Laravel</li>
+            <li>MySQL</li>
+            <li>Git & GitHub</li>
+        </ol>
+    </div>
+
+    <div class="list-box">
+        <h2>🚀 Unordered List</h2>
+
+        <ul>
+            <li>Artificial Intelligence</li>
+            <li>Cyber Security</li>
+            <li>Cloud Computing</li>
+            <li>Machine Learning</li>
+            <li>Data Science</li>
+            <li>UI / UX Design</li>
+            <li>Mobile Development</li>
+            <li>DevOps</li>
+            <li>SEO</li>
+            <li>Digital Marketing</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
